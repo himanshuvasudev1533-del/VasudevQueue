@@ -1,0 +1,5 @@
+1. python.org se Python install karein, "Add python.exe to PATH" tick karein (sirf ek baar).
+2. Start.bat double-click karein. Firewall pooche to Allow access.
+3. HDMI TV: "TV mode" dabayein, nayi window TV par le jaayein, F11.
+4. Wi-Fi TV: page ke neeche likha address TV browser mein kholein.
+5. Awaaz: sirf ek window mein "Awaaz chalu karein" dabayein.
